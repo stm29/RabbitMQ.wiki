@@ -16,6 +16,8 @@ Connects with Queue with Binding & Binding Key of the Queue
 * Queue
 * Consumer
 
+- [RabbitMQ Architecture ](https://lucid.app/lucidchart/invitations/accept/inv_0016d15c-4f3a-4c52-bda8-5772dbfc9a4f)
+
 ***
 
 **How TO IMPLEMENT RabbitMQ**
